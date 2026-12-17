@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Hemingway Hotel</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body id="top">
+
+<header class="header">
+    <a href="index.html" class="logo">HEMINGWAY <span>HOTEL</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="navbar">
+        <a href="index.html">Home</a><a href="about.html">About Us</a>
+        <a href="rooms.html">Rooms</a><a href="dining.html">Dining</a>
+        <a href="facilities.html">Facilities</a><a href="booking.html">Booking</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section class="page-banner contact-banner">
+        <div><p class="eyebrow">WE ARE HERE TO HELP</p><h1>Contact Us</h1><p>Get in touch with Hemingway Hotel.</p></div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h2>We Would Love to Hear From You</h2>
+            <p>Send us your questions, feedback or enquiries.</p>
+        </div>
+
+        <div class="contact-layout">
+            <div class="contact-details">
+                <h2>Contact Information</h2>
+                <div class="contact-item"><h3>Address</h3><p>Nairobi, Kenya</p></div>
+                <div class="contact-item"><h3>Phone</h3><p>+254 700 000 000</p></div>
+                <div class="contact-item"><h3>Email</h3><p>info@hemingwayhotel.com</p></div>
+                <div class="contact-item"><h3>Opening Hours</h3><p>Reception: 24 hours</p></div>
+            </div>
+
+            <form id="contactForm" class="hotel-form">
+                <div class="form-group">
+                    <label for="contactName">Full Name</label>
+                    <input type="text" id="contactName" name="contactName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactEmail">Email Address</label>
+                    <input type="email" id="contactEmail" name="contactEmail" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+
+                <button type="submit" class="btn">Send Message</button>
+                <p id="contactMessage" class="form-message" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-content">
+        <div><h3>HEMINGWAY HOTEL</h3><p>Luxury, comfort and exceptional hospitality.</p></div>
+        <div><h3>Quick Links</h3><a href="about.html">About Us</a><a href="rooms.html">Rooms</a><a href="booking.html">Booking</a></div>
+        <div><h3>Contact</h3><p>Nairobi, Kenya</p><p>+254 700 000 000</p><p>info@hemingwayhotel.com</p></div>
+    </div>
+    <p class="copyright">© <span class="year"></span> Hemingway Hotel. All Rights Reserved.</p>
+</footer>
+<a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+</body>
+</html>

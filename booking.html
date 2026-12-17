@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking | Hemingway Hotel</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body id="top">
+
+<header class="header">
+    <a href="index.html" class="logo">HEMINGWAY <span>HOTEL</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="navbar">
+        <a href="index.html">Home</a><a href="about.html">About Us</a>
+        <a href="rooms.html">Rooms</a><a href="dining.html">Dining</a>
+        <a href="facilities.html">Facilities</a><a href="booking.html" class="active">Booking</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section class="page-banner booking-banner">
+        <div><p class="eyebrow">PLAN YOUR VISIT</p><h1>Book Your Stay</h1><p>Complete the form to make a booking enquiry.</p></div>
+    </section>
+
+    <section class="section form-section">
+        <div class="section-heading">
+            <p class="eyebrow">RESERVATIONS</p>
+            <h2>Booking Form</h2>
+            <p>Enter your details and preferred accommodation.</p>
+        </div>
+
+        <form id="bookingForm" class="hotel-form">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="room">Room Type</label>
+                    <select id="room" name="room" required>
+                        <option value="">Select a room</option>
+                        <option value="Standard Room">Standard Room</option>
+                        <option value="Deluxe Room">Deluxe Room</option>
+                        <option value="Luxury Suite">Luxury Suite</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="checkin">Check-in Date</label>
+                    <input type="date" id="checkin" name="checkin" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="checkout">Check-out Date</label>
+                    <input type="date" id="checkout" name="checkout" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="guests">Number of Guests</label>
+                    <input type="number" id="guests" name="guests" min="1" max="20" value="1" required>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="requests">Special Requests</label>
+                    <textarea id="requests" name="requests" rows="5" placeholder="Any additional information?"></textarea>
+                </div>
+            </div>
+
+            <button type="submit" class="btn">Submit Booking Enquiry</button>
+            <p id="bookingMessage" class="form-message" aria-live="polite"></p>
+        </form>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-content">
+        <div><h3>HEMINGWAY HOTEL</h3><p>Luxury, comfort and exceptional hospitality.</p></div>
+        <div><h3>Quick Links</h3><a href="about.html">About Us</a><a href="rooms.html">Rooms</a><a href="contact.html">Contact</a></div>
+        <div><h3>Contact</h3><p>Nairobi, Kenya</p><p>+254 700 000 000</p><p>info@hemingwayhotel.com</p></div>
+    </div>
+    <p class="copyright">© <span class="year"></span> Hemingway Hotel. All Rights Reserved.</p>
+</footer>
+<a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+</body>
+</html>
